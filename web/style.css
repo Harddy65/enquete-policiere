@@ -1,0 +1,102 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  color: #2c3e50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 400px;
+}
+
+h1 {
+  font-size: 20px;
+  text-align: center;
+}
+
+form {
+  margin: 20px 0;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+select, button {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #3498db;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+#result {
+  margin: 15px 0;
+  font-size: 16px;
+  text-align: center;
+}
+
+#icon {
+  font-size: 20px;
+  margin-right: 8px;
+}
+
+#progress {
+  background: #ecf0f1;
+  border-radius: 5px;
+  height: 25px;
+  margin: 10px 0;
+  overflow: hidden;
+}
+
+#bar {
+  height: 100%;
+  width: 0%;
+  background: #27ae60;
+  color: white;
+  text-align: center;
+  font-size: 14px;
+  line-height: 25px;
+  transition: width 0.5s ease;
+}
+
+#details-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+}
+
+#details-list li {
+  background: #f9f9f9;
+  margin: 6px 0;
+  padding: 8px 12px;
+  border-left: 4px solid #2c3e50;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+#details-list li:hover {
+  background: #ecf0f1;
+}
